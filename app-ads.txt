@@ -1,0 +1,2 @@
+# Completar con el renglon que da AdMob (Apps > Ver todas las apps > app-ads.txt), en lugar del de abajo y sin el #:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
